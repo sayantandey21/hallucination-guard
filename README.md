@@ -10,7 +10,7 @@
 
 HallucinationGuard is an evidence-based AI verification engine designed to detect fabricated, exaggerated, or unsupported claims in Large Language Model (LLM) outputs. Given a trusted **ground-truth source** (raw text or uploaded PDF) and an **AI-generated answer**, it breaks the response into atomic claims, retrieves the closest supporting evidence, and scores each claim using **Natural Language Inference (NLI)**.
 
-> **Live Demo:** [Launch HallucinationGuard](YOUR_STREAMLIT_URL_HERE)
+> **Live Demo:** [Launch HallucinationGuard](https://hallucination-guard-s-dey21.streamlit.app)
 
 ---
 
