@@ -7,7 +7,7 @@
 *Catch fabricated, exaggerated, and unsupported AI outputs before they reach production.*
 
 <p>
-  <a href="YOUR_STREAMLIT_URL_HERE">
+  <a href=https://hallucination-guard-s-dey21.streamlit.app>
     <img src="https://img.shields.io/badge/▶_LIVE_DEMO-Streamlit_Cloud-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo" />
   </a>
   <a href="https://github.com/sayantandey21/hallucination-guard">
