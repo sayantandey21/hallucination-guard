@@ -35,8 +35,8 @@
   <a href="#-features">Features</a> •
   <a href="#-scoring-methodology">Scoring</a> •
   <a href="#-sample-walkthrough">Demo Output</a> •
+  <a href="#-conclusion--key-takeaways">Conclusion</a> •
   <a href="#-quick-start">Quick Start</a> •
-  <a href="#-deployment">Deployment</a> •
   <a href="#-roadmap">Roadmap</a>
 </p>
 
